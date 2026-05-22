@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        #container-flex {
+            display: flex;                
+            flex-direction: row;           
+            align-items: center;           
+            justify-content: space-between;
+            
+            background-color: #f0f0f0;  
+            height: 200px;             
+            padding: 10px;
+            border: 2px dashed #cccccc;
+        }
+        .item {
+            color: #ffffff;
+            padding: 20px;
+            font-weight: bold;
+            text-align: center;
+            border-radius: 4px;
+            flex-shrink: 1;                
+            min-width: 100px;              
+        }
+        .item-mouse { background-color: #ff5722; }
+        .item-teclado { background-color: #4caf50; }
+        .item-monitor { background-color: #007bff; }
+        
+        @media (max-width: 600px) {
+            #container-flex {
+                flex-direction: column;  
+                height: auto;             
+                gap: 15px;           
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="container-flex">
+        <div class="item item-mouse">Mouse Gamer</div>
+        <div class="item item-teclado">Teclado Mecanico</div>
+        <div class="item item-monitor">Monitor LED</div>
+    </div>
+
+</body>
+</html>

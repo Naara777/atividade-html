@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        #container-flex {
+            display: flex;                
+            flex-direction: row;           
+            align-items: center;          
+            justify-content: space-between;
+            
+            background-color: #f0f0f0;     
+            height: 200px;                
+            padding: 10px;
+            border: 2px dashed #cccccc;
+        }
+        .item {
+            color: #ffffff;
+            padding: 20px;
+            font-weight: bold;
+            text-align: center;
+            border-radius: 4px;
+
+            flex-shrink: 1;                
+            min-width: 100px;            
+        }
+        .item-mouse { background-color: #ff5722; }
+        .item-teclado { background-color: #4caf50; }
+        .item-monitor { background-color: #007bff; }
+    </style>
+</head>
+<body>
+
+    <div id="container-flex">
+        <div class="item item-mouse">Eletronicos</div>
+        <div class="item item-teclado">Roupas</div>
+        <div class="item item-monitor">Acessorios</div>
+    </div>
+</body>
+</html>
